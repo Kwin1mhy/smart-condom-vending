@@ -1,0 +1,11 @@
+{
+  "name": "smart-condom-vending",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Storefront and order database for a condom vending machine",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>ฐานข้อมูลตู้ · Smart Condom Vending</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Mitr:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<header class="wrap"><span class="id"><i></i>Terminal-ID: VEND-01</span><a class="link" href="/">ไปหน้าร้าน</a></header>
+<main class="wrap">
+  <h1>ฐานข้อมูลตู้</h1>
+  <p class="err" id="err" role="alert" hidden></p>
+  <form id="login" hidden>
+    <label for="pw">รหัสผ่านผู้ดูแล</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <button class="go">เข้าดูข้อมูล</button>
+  </form>
+  <div id="board" hidden>
+    <dl class="facts">
+      <div><dt>ลูกค้าทั้งหมด</dt><dd><span id="customers"></span> <small>คน</small></dd></div>
+      <div><dt>ยอดขายรวม</dt><dd><span id="revenue"></span> <small>บาท</small></dd></div>
+      <div><dt>รอรับสินค้า</dt><dd><span id="waiting"></span> <small>รายการ</small></dd></div>
+    </dl>
+    <section><h2>จำนวนที่ขายแยกตามไซส์</h2><div id="sizes"></div></section>
+    <section><h2>สต็อกในตู้</h2><div class="stock" id="stock"></div></section>
+    <section>
+      <h2>คำสั่งซื้อ</h2>
+      <table class="stack"><thead><tr><th>ตั๋ว</th><th>รายการ</th><th>ยอด</th><th>เวลา</th><th>สถานะ</th><th></th></tr></thead><tbody id="orders"></tbody></table>
+      <nav class="pager" aria-label="หน้าของคำสั่งซื้อ"><button id="prev">ก่อนหน้า</button><span class="num" id="page"></span><button id="next">ถัดไป</button></nav>
+    </section>
+  </div>
+</main>
+<script src="js/admin.js"></script>
+</body>
+</html>

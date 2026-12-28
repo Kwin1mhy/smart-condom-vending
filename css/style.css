@@ -110,7 +110,7 @@ h2.big{font-size:clamp(30px,4vw,42px);letter-spacing:-.015em}
 /* data */
 #data{display:grid;gap:40px}
 .stock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:18px}
-.stock>div{background:var(--c);color:var(--deep);border-radius:26px;padding:20px 22px}.stock .mute{color:inherit}.stock .qty button{background:#fff;border:0;color:var(--deep)}
+.stock>div{background:var(--c);color:var(--deep);border-radius:26px;padding:20px 22px}.stock .mute{color:inherit}
 .stock .n{font-size:52px;font-weight:600;line-height:1.1}
 table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
 th{text-align:left;font-weight:500;color:var(--mute);font-size:14px}th,td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:middle}
